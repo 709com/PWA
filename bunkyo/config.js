@@ -9,7 +9,7 @@
 //   ほかの機能のファイルには手を入れなくて済みます。
 
 const BK_CONFIG = {
-  VERSION: '0.2.0',
+  VERSION: '0.3.0',
 
   // 【お休みの切り替え】ここ1か所でアプリ全体を止められます。
   //   force: true にすると、すぐにお休み画面になる（手動）。
@@ -37,10 +37,11 @@ const BK_CONFIG = {
       status: 'soon', files: [],
       teaser: '画面の土器から伸びる光が、「弥生式土器発掘ゆかりの地」の碑の方角を指します。碑までの距離も出します。' },
     { id: 'kuka', no: '四', name: '区歌カラオケ', desc: '歌えたら、歌唱認定書',
-      status: 'open', files: ['./data/kuka.js', './apps/kuka.js'], assets: ['./apps/kuka.css'] },
+      status: 'open', files: ['./data/kuka.js', './apps/kuka.js'], assets: ['./apps/kuka.css'],
+      majime: '区歌を聞いたのは、いつが最後ですか？ 区のことを知る機会は足りていますか？' },
     { id: 'nenne', no: '五', name: '赤ちゃん寝かしつけ', desc: '文京区の音で、おやすみ',
-      status: 'soon', files: [],
-      teaser: '文京区らしい音（すべて手作り）で寝かしつけます。タイマーで静かに消えます。' },
+      status: 'open', files: ['./data/kuka.js', './apps/nenne.js'], assets: ['./apps/nenne.css'],
+      majime: '夜、頼れる場所はありますか？ 子育ての「あったらいいな」を教えてください。' },
     { id: 'botsu', no: '六', name: '没案コーナー', desc: '採用されなかった案たち',
       status: 'soon', files: [],
       teaser: '採用されなかった案を並べます。「復活希望」が多い案は、作者に届きます。' }

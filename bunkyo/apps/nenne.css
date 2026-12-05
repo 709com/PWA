@@ -1,0 +1,13 @@
+/* このファイルは、五番窓口「赤ちゃん寝かしつけ」だけの見た目です。色は style.css の決まり（紙・墨・朱）を使います。 */
+.nn-list { list-style:none; margin:0; padding:0; border-top:1.5px solid var(--ink); }
+.nn-list li { border-bottom:1px solid var(--rule); }
+.nn-list button, .nn-wait { display:block; width:100%; min-height:64px; padding:10px 12px; text-align:left; background:none; border:0; color:var(--ink); font:inherit; }
+.nn-list b { display:block; font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:18px; }
+.nn-list span { display:block; font-size:13px; color:var(--sub); margin-top:2px; }
+.nn-list button[aria-pressed="true"] { background:var(--ink); color:var(--inv); }
+.nn-list button[aria-pressed="true"] span { color:var(--inv); opacity:.8; }
+.nn-wait { opacity:.6; }
+.nn-name { font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:22px; font-weight:700; margin:0; }
+.nn-left { font-size:17px; margin:4px 0 10px; }
+.nn-meter { height:4px; background:var(--rule); margin:0 0 8px; }
+.nn-meter i { display:block; height:4px; width:0; background:var(--shu); transition:width .4s; }
