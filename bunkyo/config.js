@@ -9,7 +9,7 @@
 //   ほかの機能のファイルには手を入れなくて済みます。
 
 const BK_CONFIG = {
-  VERSION: '0.3.0',
+  VERSION: '0.4.0',
 
   // 【お休みの切り替え】ここ1か所でアプリ全体を止められます。
   //   force: true にすると、すぐにお休み画面になる（手動）。
@@ -43,8 +43,8 @@ const BK_CONFIG = {
       status: 'open', files: ['./data/kuka.js', './apps/nenne.js'], assets: ['./apps/nenne.css'],
       majime: '夜、頼れる場所はありますか？ 子育ての「あったらいいな」を教えてください。' },
     { id: 'botsu', no: '六', name: '没案コーナー', desc: '採用されなかった案たち',
-      status: 'soon', files: [],
-      teaser: '採用されなかった案を並べます。「復活希望」が多い案は、作者に届きます。' }
+      status: 'open', files: ['./apps/botsu.js'], assets: ['./apps/botsu.css'],
+      majime: '区に出した意見が、その後どうなったか。見えるようになっていますか？' }
   ]
 };
 

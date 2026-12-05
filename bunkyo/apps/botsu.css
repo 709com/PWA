@@ -1,0 +1,10 @@
+/* このファイルは、六番窓口「没案コーナー」だけの見た目です。色は style.css の決まり（紙・墨・朱）を使います。 */
+.bt-list { list-style:none; margin:14px 0 0; padding:0; }
+.bt-card { position:relative; border:1.5px solid var(--ink); background:var(--card); padding:14px 14px 16px; margin:0 0 14px; }
+.bt-no { font-size:12px; color:var(--sub); margin:0; }
+.bt-card h2 { font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:21px; margin:2px 64px 8px 0; text-decoration:line-through; text-decoration-color:var(--shu); text-decoration-thickness:2px; }
+.bt-card dl { margin:0; font-size:15px; }
+.bt-card dt { font-size:12px; color:var(--sub); margin-top:8px; }
+.bt-card dd { margin:0; }
+.bt-stamp { position:absolute; top:10px; right:12px; width:50px; height:50px; border:3.5px solid var(--shu); border-radius:50%; color:var(--shu);
+  font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:28px; font-weight:700; line-height:43px; text-align:center; transform:rotate(-12deg); opacity:.9; }
