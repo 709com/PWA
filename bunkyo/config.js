@@ -9,7 +9,7 @@
 //   ほかの機能のファイルには手を入れなくて済みます。
 
 const BK_CONFIG = {
-  VERSION: '0.4.0',
+  VERSION: '0.5.0',
 
   // 【お休みの切り替え】ここ1か所でアプリ全体を止められます。
   //   force: true にすると、すぐにお休み画面になる（手動）。
@@ -34,8 +34,8 @@ const BK_CONFIG = {
       status: 'soon', files: [],
       teaser: 'スマホの傾きを測って、区内の坂にたとえます。ふつうの水準器としても、ちゃんと使えるものにします。' },
     { id: 'yayoi', no: '三', name: '弥生コンパス', desc: '土器が、あの碑を指す',
-      status: 'soon', files: [],
-      teaser: '画面の土器から伸びる光が、「弥生式土器発掘ゆかりの地」の碑の方角を指します。碑までの距離も出します。' },
+      status: 'open', files: ['./data/yayoi.js', './apps/yayoi.js'], assets: ['./apps/yayoi.css'],
+      majime: '足もとに歴史が眠るまちです。子どもに伝えたい場所は、どこですか？' },
     { id: 'kuka', no: '四', name: '区歌カラオケ', desc: '歌えたら、歌唱認定書',
       status: 'open', files: ['./data/kuka.js', './apps/kuka.js'], assets: ['./apps/kuka.css'],
       majime: '区歌を聞いたのは、いつが最後ですか？ 区のことを知る機会は足りていますか？' },

@@ -1,0 +1,14 @@
+/* このファイルは、三番窓口「弥生コンパス」だけの見た目です。色は style.css の決まり（紙・墨・朱。藍は光）を使います。 */
+.yy-dial { display:block; width:min(80vw,330px); margin:0 auto; }
+.yy-ring { fill:var(--card); stroke:var(--ink); stroke-width:2.5; }
+.yy-n { font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:17px; font-weight:700; fill:var(--shu); }
+.yy-tick { stroke:var(--shu); stroke-width:2; }
+.yy-beam { stroke:#2f7fd6; stroke-width:4; stroke-linecap:round; }
+.yy-glow { stroke:#2f7fd6; stroke-width:16; stroke-linecap:round; opacity:.22; }
+.yy-tip { fill:#2f7fd6; }
+.yy-pot { fill:var(--card); stroke:var(--ink); stroke-width:3; stroke-linejoin:round; stroke-linecap:square; }
+.yy-pot2 { fill:none; stroke:var(--ink); stroke-width:1.5; }
+.yy-dist { font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; text-align:center; font-size:20px; font-weight:700; margin:10px 0 0; }
+.yy-dist b { font-size:56px; color:var(--shu); font-variant-numeric:tabular-nums; }
+.yy-dir { text-align:center; font-size:16px; margin:2px 0 0; min-height:26px; }
+.yy-h { font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:19px; border-bottom:1.5px solid var(--ink); padding-bottom:4px; margin:30px 0 8px; }
