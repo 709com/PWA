@@ -4,11 +4,12 @@
 // 【機能を1つ開けるとき】
 //   1) apps/ にその機能のファイルを置く
 //   2) 下の TILES の該当行の status を 'open' にし、files にファイル名を書く
+//      （見た目のファイルなど、命令ではないファイルは assets に書く）
 //   3) VERSION を上げ、sw.js の VERSION も同じ番号にする（使っている人に「新しい機能が届きました」と出る）
 //   ほかの機能のファイルには手を入れなくて済みます。
 
 const BK_CONFIG = {
-  VERSION: '0.1.1',
+  VERSION: '0.2.0',
 
   // 【お休みの切り替え】ここ1か所でアプリ全体を止められます。
   //   force: true にすると、すぐにお休み画面になる（手動）。
@@ -36,8 +37,7 @@ const BK_CONFIG = {
       status: 'soon', files: [],
       teaser: '画面の土器から伸びる光が、「弥生式土器発掘ゆかりの地」の碑の方角を指します。碑までの距離も出します。' },
     { id: 'kuka', no: '四', name: '区歌カラオケ', desc: '歌えたら、歌唱認定書',
-      status: 'soon', files: [],
-      teaser: '文京区歌を、伴奏に合わせて歌えるようにします。権利の確認が済んでから開けます。' },
+      status: 'open', files: ['./data/kuka.js', './apps/kuka.js'], assets: ['./apps/kuka.css'] },
     { id: 'nenne', no: '五', name: '赤ちゃん寝かしつけ', desc: '文京区の音で、おやすみ',
       status: 'soon', files: [],
       teaser: '文京区らしい音（すべて手作り）で寝かしつけます。タイマーで静かに消えます。' },
@@ -49,6 +49,6 @@ const BK_CONFIG = {
 
 // 開いているタイルのファイルも、通信なしで使えるように保存する
 BK_CONFIG.ALL_FILES = BK_CONFIG.CORE_FILES.concat(
-  ...BK_CONFIG.TILES.filter((t) => t.status === 'open').map((t) => t.files));
+  ...BK_CONFIG.TILES.filter((t) => t.status === 'open').map((t) => t.files.concat(t.assets || [])));
 
 self.BK_CONFIG = BK_CONFIG;
