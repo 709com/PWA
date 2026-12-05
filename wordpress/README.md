@@ -46,7 +46,7 @@ iPhoneの「ショートカット」アプリが、決まった時刻に現在�
 ## 第1部：WordPressにプラグインを入れる
 
 1. 次のファイルをパソコンでダウンロードします（zipのまま使います。開かなくて大丈夫です）
-   https://709com.github.io/PWA/wordpress/genzaichi.zip
+   https://709com.github.io/jikken/wordpress/genzaichi.zip
 2. WordPressの管理画面で「プラグイン」→「新規プラグインを追加」を開きます
 3. 上の「プラグインのアップロード」→「ファイルを選択」で、ダウンロードしたzipを選びます
 4. 「今すぐインストール」→「プラグインを有効化」を押します

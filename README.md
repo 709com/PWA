@@ -3,7 +3,7 @@
 
 iPhoneのホーム画面に追加して使うWebアプリ（PWA）を、1つずつ作って試すためのリポジトリです。
 
-- 公開ページ：https://709com.github.io/PWA/
+- 公開ページ：https://709com.github.io/jikken/
 - アプリは1つにつき1フォルダ（例：`/water/`）。トップページ `index.html` にアプリ一覧があります。
 
 ## 方針
