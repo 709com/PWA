@@ -99,7 +99,7 @@
         h('p', { class: 'sub', text: '〜本家・東京ドーム換算機〜' }),
         h('p', { class: 'by', text: '制作：ぶんきょう子育て.ネット（区議会の会派）' }),
         sealSvg()),
-      h('p', { class: 'guide' }, h('span', { text: '窓口は6つ。支度のできた順に開きます。' }), h('span', { text: '本日 ' + C.TILES.filter(function (t) { return t.status === 'open'; }).length + '／6' })),
+      h('p', { class: 'guide' }, h('span', { text: (C.TILES.every(function (t) { return t.status === 'open'; }) ? '窓口は6つ。番号をえらんでどうぞ。' : '窓口は6つ。支度のできた順に開きます。') }), h('span', { text: '本日 ' + C.TILES.filter(function (t) { return t.status === 'open'; }).length + '／6' })),
       list,
       h('nav', { class: 'foot', 'aria-label': 'このアプリの案内' },
         h('a', { href: '#/voices' }, '届いた声と、その後'),

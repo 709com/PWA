@@ -9,7 +9,7 @@
 //   ほかの機能のファイルには手を入れなくて済みます。
 
 const BK_CONFIG = {
-  VERSION: '0.5.0',
+  VERSION: '0.6.0',
 
   // 【お休みの切り替え】ここ1か所でアプリ全体を止められます。
   //   force: true にすると、すぐにお休み画面になる（手動）。
@@ -30,9 +30,9 @@ const BK_CONFIG = {
     { id: 'dome', no: '一', name: '東京ドーム換算機', desc: '何でも文京区の単位に',
       status: 'open', files: ['./apps/dome.js'],
       majime: '区内の公園をぜんぶ足すと、東京ドーム何個分でしょう。足りていると思いますか？' },
-    { id: 'saka', no: '二', name: '坂の水準器', desc: 'いまの傾き、何坂くらい？',
-      status: 'soon', files: [],
-      teaser: 'スマホの傾きを測って、区内の坂にたとえます。ふつうの水準器としても、ちゃんと使えるものにします。' },
+    { id: 'saka', no: '二', name: '坂の水準器', desc: 'いまの傾き、何度くらい？',
+      status: 'open', files: ['./data/saka.js', './apps/saka.js'], assets: ['./apps/saka.css'],
+      majime: '坂の多いまちです。ベビーカーや車いすで、困っている坂はありませんか？' },
     { id: 'yayoi', no: '三', name: '弥生コンパス', desc: '土器が、あの碑を指す',
       status: 'open', files: ['./data/yayoi.js', './apps/yayoi.js'], assets: ['./apps/yayoi.css'],
       majime: '足もとに歴史が眠るまちです。子どもに伝えたい場所は、どこですか？' },

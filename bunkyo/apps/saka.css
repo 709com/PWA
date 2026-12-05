@@ -1,0 +1,16 @@
+/* このファイルは、二番窓口「坂の水準器」だけの見た目です。色は style.css の決まり（紙・墨・朱）を使います。 */
+.sk-mode { font-size:13px; color:var(--sub); text-align:center; margin:0 0 6px; }
+.sk-dial { display:block; width:min(72vw,300px); margin:0 auto; }
+.sk-ring { fill:var(--card); stroke:var(--ink); stroke-width:3; }
+.sk-mid { fill:none; stroke:var(--ink); stroke-width:1.5; }
+.sk-axis { stroke:var(--rule); stroke-width:1; }
+.sk-bub { fill:var(--shu); opacity:.85; }
+.sk-bub.ok, .sk-line.ok { fill:var(--ai); stroke:var(--ai); }
+.sk-line { stroke:var(--shu); stroke-width:6; stroke-linecap:square; }
+.sk-num { font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; text-align:center; margin:8px 0 0; line-height:1.1; }
+.sk-num b { font-size:72px; color:var(--shu); font-variant-numeric:tabular-nums; }
+.sk-num span { font-size:24px; font-weight:700; }
+.sk-pct { text-align:center; font-size:14px; color:var(--sub); margin:2px 0 0; font-variant-numeric:tabular-nums; }
+.sk-say { text-align:center; font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:18px; font-weight:700; min-height:54px; margin:10px 0 0; }
+.sk-h { font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-size:19px; border-bottom:1.5px solid var(--ink); padding-bottom:4px; margin:30px 0 8px; }
+.row .btn { flex:1; }
