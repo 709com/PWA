@@ -139,7 +139,7 @@
 <script>
 // ===== 基本の設定 =====
 // アプリを更新するときは、この番号と sw.js の VERSION を同じ番号に上げる
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.0.1';
 const KEY_COUNTERS = 'counter:counters';  // カウンターの名前と色
 const KEY_CUR = 'counter:current';        // いま選んでいるカウンター
 const COLORS = ['#d0532b', '#2f7f8f', '#3b5bab', '#2e8b57', '#8a5cd0', '#c8507a', '#a87a12', '#555f6d'];
@@ -383,7 +383,8 @@ async function giveFile(name, text, type) {
   setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
 const stamp = () => { const d = new Date(); return d.getFullYear() + p2(d.getMonth() + 1) + p2(d.getDate()); };
-const csvCell = (v) => { const s = String(v); return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+// 文字の欄で先頭が = + - @ などのときは、Excelで式として動かないよう ' を付ける（金額などの数値はそのまま）
+const csvCell = (v) => { let s = String(v); if (typeof v !== 'number' && /^[=+\-@\t\r\n]/.test(s)) s = "'" + s; return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
 function csvText(rows) { return '﻿' + rows.map((r) => r.map(csvCell).join(',')).join('\r\n') + '\r\n'; }
 function nameOf(cid) { const c = counters.find((x) => x.id === cid); return c ? c.name : '（削除したカウンター）'; }
 $('csv-day').onclick = () => {

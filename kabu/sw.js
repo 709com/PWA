@@ -2,7 +2,7 @@
 // アプリを更新するときは、下の VERSION と index.html の APP_VERSION を同じ番号に上げてください。
 
 const VERSION = '1.0.0';
-const CACHE = 'p-tojimari-' + VERSION;
+const CACHE = 'kabu-' + VERSION;
 const FILES = ['./', './index.html', './manifest.json', './icon-180.png', './icon-512.png'];
 
 // 初めて読み込まれたとき：必要なファイルをまとめて保存する
@@ -15,7 +15,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('p-tojimari-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('kabu-') && k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
